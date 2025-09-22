@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: goit-fastapi-app
+    env: docker
+    dockerfilePath: ./Dockerfile
+    autoDeploy: false
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      
